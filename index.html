@@ -12,12 +12,21 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto+Slab:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 
-    <!-- OG Tags -->
+    <!-- OG Tags (preview do link no WhatsApp/redes) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Contribua com Piracanga!" />
     <meta property="og:url" content="https://contribua.piracanga.online" />
     <meta property="og:title" content="Contribua com Piracanga!" />
-    <meta property="og:description" content="Ao pisar neste território, você se conecta com uma ecovila em constante transformação — e você também faz parte disso." />
-    <meta property="og:image" content="https://contribua.piracanga.online/imgs/banner.jpg" />
+    <meta property="og:description" content="De fazenda de cocos abandonada a floresta em plena regeneração. Apoie o Fundo Socioambiental com Pix ou PayPal em menos de 1 minuto." />
+    <meta property="og:image" content="https://contribua.piracanga.online/imgs/og-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contribua com Piracanga!" />
+    <meta name="twitter:description" content="De fazenda de cocos abandonada a floresta em plena regeneração. Apoie o Fundo Socioambiental em menos de 1 minuto." />
+    <meta name="twitter:image" content="https://contribua.piracanga.online/imgs/og-preview.jpg" />
 
     <link rel="icon" type="image/x-icon" href="/imgs/favicon.png">
 
@@ -186,6 +195,40 @@
         .icon {
             font-size: 40px;
             color: #6aaf8d;
+        }
+
+        /* cards de "O que você está apoiando" */
+        .support-card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 26px 16px 20px;
+            height: 100%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .06);
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .support-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, .1);
+        }
+
+        .support-icon svg {
+            width: 84px;
+            height: 84px;
+            display: block;
+            margin: 0 auto 12px;
+        }
+
+        .support-card h4 {
+            font-family: 'Roboto Slab', serif;
+            color: #00a97e;
+            font-size: 1.15rem;
+        }
+
+        .support-card p {
+            font-size: .9rem;
+            color: #6b7a6f;
+            margin-bottom: 0;
         }
 
         h1 {
@@ -366,7 +409,7 @@
                     <h2 data-pt="Fundo Socioambiental de Piracanga" data-en="Piracanga Socio-environmental Fund">Fundo Socioambiental de Piracanga</h2>
                     <p class="mt-4" data-pt="O Fundo Socioambiental é uma iniciativa da Associação de Moradores de Piracanga em parceria com organizações locais, criada com o propósito de apoiar os projetos de regeneração social e ambiental da nossa ecovila." data-en="The Socio-environmental Fund is an initiative of the Piracanga Residents' Association in partnership with local organizations, created to support the social and environmental regeneration projects of our ecovillage.">O Fundo Socioambiental é uma iniciativa da Associação de Moradores de Piracanga em parceria com organizações locais, criada com o propósito de apoiar os projetos de regeneração social e ambiental da nossa ecovila.</p>
                     <p data-pt="Ele é sustentado por contribuições voluntárias dos visitantes que passam por aqui e desejam retribuir de forma consciente a experiência de estar em Piracanga." data-en="It is sustained by voluntary contributions from visitors who pass through here and wish to consciously give back for the experience of being in Piracanga.">Ele é sustentado por contribuições voluntárias dos visitantes que passam por aqui e desejam retribuir de forma consciente a experiência de estar em Piracanga.</p>
-                    <p data-pt="Cada contribuição feita por você, visitante, ajuda a manter e expandir ações transformadoras que cuidam das pessoas, da terra e da água neste território que te acolhe." data-en="Each contribution you make as a visitor helps sustain and expand transformative actions that care for the people, the land and the water of this territory that welcomes you.">Cada contribuição feita por você, visitante, ajuda a manter e expandir ações transformadoras que cuidam das pessoas, da terra e da água neste território que te acolhe.</p>
+                    <p data-pt="Cada contribuição feita por você, visitante, ajuda a manter e expandir ações transformadoras que cuidam das pessoas, da terra e da Água neste território que te acolhe." data-en="Each contribution you make as a visitor helps sustain and expand transformative actions that care for the people, the land and the water of this territory that welcomes you.">Cada contribuição feita por você, visitante, ajuda a manter e expandir ações transformadoras que cuidam das pessoas, da terra e da Água neste território que te acolhe.</p>
                 </div>
             </div>
         </div>
@@ -426,25 +469,72 @@
             <div class="row justify-content-center">
                 <div class="col-lg-9">
                     <h2 data-pt="O que você está apoiando" data-en="What you are supporting">O que você está apoiando</h2>
-                    <p class="mt-4" data-pt="A contribuição socioambiental permite que os visitantes apoiem diretamente os projetos que mantêm a ecovila viva, sustentável e inclusiva através de ações reais de cuidado com nosso território." data-en="The socio-environmental contribution allows visitors to directly support the projects that keep the ecovillage alive, sustainable and inclusive through real actions of care for our territory.">A contribuição socioambiental permite que os visitantes apoiem diretamente os projetos que mantêm a ecovila viva, sustentável e inclusiva através de ações reais de cuidado com nosso território.</p>
-                    <!-- Sugestão: substituir os emojis abaixo por fotos reais dos projetos (Escola Almar,
-                         ações no Caubi/Campina Grande, mutirões no mangue). Fotos reais de pessoas
-                         aumentam a confiança e a conversão. -->
-                    <div class="row mt-4">
-                        <div class="col-md-4">
-                            <div class="icon">📚</div>
-                            <h4 style="font-family:'Roboto Slab',serif; color:#00a97e;" data-pt="Educação" data-en="Education">Educação</h4>
-                            <p data-pt="Escola Almar e Escola da Natureza" data-en="Almar School and Nature School">Escola Almar e Escola da Natureza</p>
+                    <p class="mt-4" data-pt="A contribuição socioambiental permite que os visitantes apoiem diretamente o que mantém a Vila de Piracanga viva, sustentável e inclusiva, através de ações reais de cuidado com nosso território." data-en="The socio-environmental contribution allows visitors to directly support what keeps Vila de Piracanga alive, sustainable and inclusive, through real actions of care for our territory.">A contribuição socioambiental permite que os visitantes apoiem diretamente o que mantém a Vila de Piracanga viva, sustentável e inclusiva, através de ações reais de cuidado com nosso território.</p>
+                    <div class="row mt-4 g-3">
+                        <div class="col-6 col-md-3">
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <!-- estrada/trilha -->
+                                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                                        <circle cx="32" cy="32" r="30" fill="#e5f3ec"/>
+                                        <path d="M14 52 C24 40, 20 30, 30 22 C38 15, 44 14, 50 12" fill="none" stroke="#486c5e" stroke-width="5" stroke-linecap="round"/>
+                                        <path d="M14 52 C24 40, 20 30, 30 22 C38 15, 44 14, 50 12" fill="none" stroke="#f9f6f1" stroke-width="1.8" stroke-dasharray="4 5" stroke-linecap="round"/>
+                                        <circle cx="19" cy="24" r="4.5" fill="#6aaf8d"/>
+                                        <path d="M19 28 v7" stroke="#486c5e" stroke-width="2.2" stroke-linecap="round"/>
+                                        <circle cx="47" cy="42" r="4.5" fill="#6aaf8d"/>
+                                        <path d="M47 46 v7" stroke="#486c5e" stroke-width="2.2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h4 data-pt="Infraestrutura" data-en="Infrastructure">Infraestrutura</h4>
+                                <p data-pt="Estrada, trilhas e zeladoria da vila" data-en="Road, trails and village upkeep">Estrada, trilhas e zeladoria da vila</p>
+                            </div>
                         </div>
-                        <div class="col-md-4">
-                            <div class="icon">🤝</div>
-                            <h4 style="font-family:'Roboto Slab',serif; color:#00a97e;" data-pt="Inclusão Social" data-en="Social Inclusion">Inclusão Social</h4>
-                            <p data-pt="Projetos com comunidades do entorno como Caubi e Campina Grande" data-en="Projects with neighboring communities such as Caubi and Campina Grande">Projetos com comunidades do entorno como Caubi e Campina Grande</p>
+                        <div class="col-6 col-md-3">
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <!-- livro com broto -->
+                                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                                        <circle cx="32" cy="32" r="30" fill="#e5f3ec"/>
+                                        <path d="M14 44 C20 41, 27 41, 32 44 C37 41, 44 41, 50 44 L50 22 C44 19, 37 19, 32 22 C27 19, 20 19, 14 22 Z" fill="#fff" stroke="#486c5e" stroke-width="2.6" stroke-linejoin="round"/>
+                                        <path d="M32 22 v22" stroke="#486c5e" stroke-width="2.2"/>
+                                        <path d="M32 30 C32 22, 26 18, 20 18 C20 26, 26 30, 32 30 Z" fill="#6aaf8d"/>
+                                        <path d="M32 30 C32 24, 37 20, 43 20 C43 27, 38 30, 32 30 Z" fill="#00a97e"/>
+                                        <path d="M32 30 v-8" stroke="#2e6b52" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h4 data-pt="Projetos" data-en="Projects">Projetos</h4>
+                                <p data-pt="Educação e regeneração ambiental" data-en="Education and environmental regeneration">Educação e regeneração ambiental</p>
+                            </div>
                         </div>
-                        <div class="col-md-4">
-                            <div class="icon">🌱</div>
-                            <h4 style="font-family:'Roboto Slab',serif; color:#00a97e;" data-pt="Regeneração Ambiental" data-en="Environmental Regeneration">Regeneração Ambiental</h4>
-                            <p data-pt="Cuidados com a água, resíduos, mata atlântica e manguezais" data-en="Care for water, waste, the Atlantic Forest and mangroves">Cuidados com a água, resíduos, mata atlântica e manguezais</p>
+                        <div class="col-6 col-md-3">
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <!-- coração com cruz -->
+                                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                                        <circle cx="32" cy="32" r="30" fill="#e5f3ec"/>
+                                        <path d="M32 50 C18 40, 12 32, 12 24.5 C12 18.5, 16.5 14, 22.5 14 C26.5 14, 30 16.2, 32 19.6 C34 16.2, 37.5 14, 41.5 14 C47.5 14, 52 18.5, 52 24.5 C52 32, 46 40, 32 50 Z" fill="#6aaf8d" stroke="#486c5e" stroke-width="2.4" stroke-linejoin="round"/>
+                                        <path d="M32 24 v14 M25 31 h14" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h4 data-pt="Fundo Saúde" data-en="Health Fund">Fundo Saúde</h4>
+                                <p data-pt="Apoio a emergências dos visitantes" data-en="Emergency support for visitors">Apoio a emergências dos visitantes</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <!-- escudo com folha -->
+                                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                                        <circle cx="32" cy="32" r="30" fill="#e5f3ec"/>
+                                        <path d="M32 12 L49 18 C49 34, 44 44, 32 51 C20 44, 15 34, 15 18 Z" fill="#fff" stroke="#486c5e" stroke-width="2.6" stroke-linejoin="round"/>
+                                        <path d="M32 40 C32 30, 36 25, 43 24 C43 32, 39 38, 32 40 Z" fill="#00a97e"/>
+                                        <path d="M32 40 C32 32, 28 27, 22 26 C22 33, 26 38, 32 40 Z" fill="#6aaf8d"/>
+                                        <path d="M32 40 v-9" stroke="#2e6b52" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h4 data-pt="Fundo de Reserva" data-en="Reserve Fund">Fundo de Reserva</h4>
+                                <p data-pt="Para situações extremas e imprevistas" data-en="For extreme and unforeseen situations">Para situações extremas e imprevistas</p>
+                            </div>
                         </div>
                     </div>
                 </div>
